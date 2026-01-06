@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+fastapi[all]
+passlib[bcrypt]
+python-jose[cryptography]
+sqlalchemy
+rasterio
+python-multipart
+fastkml
+geopandas
+fastapi
+uvicorn[standard]
+fastapi[all]
+passlib[bcrypt]
+python-jose[cryptography]
+sqlalchemy
+bcrypt==4.0.1
